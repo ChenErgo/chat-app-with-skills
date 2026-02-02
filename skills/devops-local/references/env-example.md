@@ -1,0 +1,9 @@
+# .env Example
+
+MYSQL_HOST=localhost
+MYSQL_PORT=3306
+MYSQL_USER=root
+MYSQL_PASSWORD=root
+MYSQL_DB=chat
+REDIS_HOST=localhost
+REDIS_PORT=6379

@@ -1,0 +1,49 @@
+package com.chatapp.api.auth.dto;
+
+import jakarta.validation.constraints.NotBlank;
+
+public class VerifyOtpRequest {
+  @NotBlank
+  private String account;
+
+  @NotBlank
+  private String otpCode;
+
+  @NotBlank
+  private String deviceId;
+
+  @NotBlank
+  private String platform;
+
+  public String getAccount() {
+    return account;
+  }
+
+  public void setAccount(String account) {
+    this.account = account;
+  }
+
+  public String getOtpCode() {
+    return otpCode;
+  }
+
+  public void setOtpCode(String otpCode) {
+    this.otpCode = otpCode;
+  }
+
+  public String getDeviceId() {
+    return deviceId;
+  }
+
+  public void setDeviceId(String deviceId) {
+    this.deviceId = deviceId;
+  }
+
+  public String getPlatform() {
+    return platform;
+  }
+
+  public void setPlatform(String platform) {
+    this.platform = platform;
+  }
+}

@@ -1,0 +1,33 @@
+name: chat_app
+version: 0.1.0
+publish_to: "none"
+
+environment:
+  sdk: ">=3.2.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.6
+  flutter_riverpod: ^2.5.1
+  go_router: ^14.2.0
+  dio: ^5.5.0
+  web_socket_channel: ^3.0.1
+  flutter_secure_storage: ^9.2.2
+  shared_preferences: ^2.3.2
+  image_picker: ^1.1.2
+  image: ^4.1.3
+  path_provider: ^2.1.4
+  flutter_staggered_grid_view: ^0.7.0
+  tdesign_flutter: ^0.1.7
+  qr_flutter: ^4.1.0
+  qr_code_scanner: ^1.0.1
+  zxing2: ^0.2.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true

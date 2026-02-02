@@ -1,0 +1,55 @@
+spring:
+  application:
+    name: chat-backend
+  profiles:
+    active: local
+  servlet:
+    multipart:
+      max-file-size: 1024MB
+      max-request-size: 1024MB
+server:
+  port: 8080
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,metrics
+  endpoint:
+    health:
+      show-details: always
+
+mybatis-plus:
+  configuration:
+    map-underscore-to-camel-case: true
+  global-config:
+    db-config:
+      id-type: ASSIGN_ID
+
+app:
+  jwt:
+    secret: change-me-please-min-32-bytes-secret
+    access-ttl-minutes: 20
+    refresh-ttl-days: 30
+  messaging:
+    recall-window-minutes: 5
+  media:
+    base-path: /data/media
+  ws:
+    heartbeat-interval-seconds: 45
+  auth:
+    otp:
+      send-limit-per-hour: 5
+      verify-limit-per-10min: 10
+    login:
+      fail-limit-per-10min: 10
+  push:
+    provider: noop
+    fcm:
+      credentials-path: /path/to/firebase-service-account.json
+  cleanup:
+    enabled: true
+    cron: "0 30 3 * * ?"
+    session-revoked-days: 7
+    session-expired-days: 7
+    receipt-retention-days: 30
+    feed-inbox-retention-days: 30
